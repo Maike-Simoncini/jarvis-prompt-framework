@@ -4,11 +4,22 @@
 ![IA](https://img.shields.io/badge/IA-Assistente%20Inteligente-blue)
 ![Prompt](https://img.shields.io/badge/Prompt-engineering-yellow)
 
-Este repositório documenta a implementação do **Jarvis**, um assistente de Inteligência Artificial integrado ao fluxo de desenvolvimento de software. O objetivo principal é otimizar a produtividade através da automação de tarefas repetitivas e geração assistida de código, permitindo que a engenharia foque em arquitetura, segurança e lógica de negócio de alto nível.
+Este repositório contém o framework de instruções do **Jarvis**, um assistente de Inteligência Artificial especializado para engenharia de software. O foco aqui é o **Prompt Engineering**: um conjunto de diretrizes de sistema que definem comportamentos específicos para diferentes fases do ciclo de desenvolvimento.
 
-A estratégia foca na redução drástica do ciclo de entrega (*lead time*) e na elevação da qualidade técnica, utilizando o Jarvis como um copiloto estratégico para validação de hipóteses e mitigação de erros operacionais.
+O Jarvis atua como um copiloto estratégico para validação de hipóteses, arquitetura e implementação assistida, otimizado para o ecossistema **Python 3.10+**.
 
-Abaixo, detalho os diferentes **modos de interação** para otimizar esse workflow:
+### 🚀 Como utilizar
+
+Para integrar o Jarvis ao seu fluxo de trabalho, siga estes passos:
+
+1.  **Escolha o Modo:** Identifique qual dos modos de interação (Ask, Edit, Plan, Agent, Study) se alinha melhor com sua necessidade atual.
+2.  **Copie o Prompt:** Abra o arquivo `.md` correspondente ao modo escolhido na pasta `/prompts`.
+3.  **Cole nas Instruções de Sistema:** Cole o conteúdo do prompt diretamente nas "Instruções Personalizadas" (Custom Instructions) do seu LLM (Large Language Model) preferido, como GitHub Copilot, ChatGPT, Gemini, etc.
+4.  **Interaja:** Comece a conversar com a IA, que agora estará configurada com a personalidade e as regras do Jarvis para aquele modo específico.
+
+---
+
+Abaixo, detalho cada um dos **modos de interação** para otimizar seu workflow:
 
 ---
 
